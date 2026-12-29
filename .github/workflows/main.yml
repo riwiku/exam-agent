@@ -42,9 +42,12 @@ jobs:
         if: always()
         run: |
           { echo '```'; tail -c 40000 "$RUNNER_TEMP/agent.log"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
-          git add -A state review reports
+          for d in state review reports; do
+            [ -d "$d" ] && git add -A "$d"
+          done
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Agent: cập nhật trạng thái và báo cáo ngày"
+          git pull --rebase origin "${GITHUB_REF_NAME:-main}"
           git push

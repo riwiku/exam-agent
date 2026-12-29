@@ -87,22 +87,30 @@ def process_subject(
             continue
 
         print(f"[{sid}] Đang xử lý: {file_path.name} (nguồn: {src_url})")
-        exam_id = f"auto-{sid}-{digest[:8]}"
-        extract_docx_images(file_path, images_dir, exam_id)
+        try:
+            exam_id = f"auto-{sid}-{digest[:8]}"
+            extract_docx_images(file_path, images_dir, exam_id)
 
-        mime, data = as_model_input(file_path)
-        prompt = build_extract_prompt(subject)
-        raw = call_gemini(mime, data, prompt)
-        ai_double_check(raw, mime, data, subject)
+            mime, data = as_model_input(file_path)
+            prompt = build_extract_prompt(subject)
+            raw = call_gemini(mime, data, prompt)
+            ai_double_check(raw, mime, data, subject)
 
-        exams_payload, bank_payload, stats = build_exam_and_bank(
-            raw=raw,
-            exam_id=exam_id,
-            subject=subject,
-            phase_id=phase.phase_id,
-            source_url=src_url,
-            existing_fps=existing_fps,
-        )
+            exams_payload, bank_payload, stats = build_exam_and_bank(
+                raw=raw,
+                exam_id=exam_id,
+                subject=subject,
+                phase_id=phase.phase_id,
+                source_url=src_url,
+                existing_fps=existing_fps,
+            )
+        except Exception as e:
+            print(f"  [{sid}] Bỏ qua file {file_path.name} do lỗi: {e}")
+            processed_hashes[digest] = f"lỗi: {e}"
+            if src_url.startswith("http"):
+                seen_urls.add(src_url)
+                subj_state["seen_urls"] = sorted(seen_urls)
+            continue
 
         if stats["total"] == 0:
             processed_hashes[digest] = "không có câu hỏi hợp lệ"

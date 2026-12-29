@@ -56,7 +56,7 @@ def page_exam(html: str) -> str | None:
     parser.feed(html)
     text = re.sub(r"\n\s*\n+", "\n", unicodedata.normalize("NFC", "".join(parser.out))).strip()
     numbers = set(re.findall(r"Câu\s*(\d+)", text))
-    return text[:200000] if len(numbers) >= 8 else None
+    return text[:35000] if len(numbers) >= 8 else None
 
 
 def extract_docx_images(docx_path: Path, out_dir: Path, prefix: str) -> list[str]:

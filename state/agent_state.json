@@ -1,0 +1,14 @@
+{
+  "hoa": {
+    "processed_hashes": {
+      "c97215fe72fb5fb884b803d3f3f04745f0c6836bfc970e68659bfdd718ea3772": "lỗi: AI dừng giữa chừng (MAX_TOKENS), cần tách nhỏ tài liệu",
+      "c1ca2c3077425ee67766b32aae64895c13eaab316f3f7d80076eb3c0214876c7": "28 câu, 14 câu cần duyệt -> review/hoa/"
+    },
+    "seen_urls": [
+      "https://vietjack.com/hoa-hoc-12-ct/de-kiem-tra-hoa-hoc-12-chuong-5.jsp",
+      "https://vietjack.com/hoa-hoc-12-kn/de-kiem-tra-hoa-hoc-12-chuong-5.jsp"
+    ],
+    "last_publish_date": "",
+    "published_today": 0
+  }
+}

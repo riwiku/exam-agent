@@ -1,0 +1,523 @@
+{
+  "type": "exams",
+  "exams": [
+    {
+      "id": "auto-hoa-c1ca2c30",
+      "title": "Đề kiểm tra Hóa học 12 Kết nối tri thức Chương 5: Pin điện và điện phân",
+      "school": null,
+      "subject": "Hóa học 12",
+      "phaseId": "cd5-pin-dien-hoa",
+      "source": "https://vietjack.com/hoa-hoc-12-kn/de-kiem-tra-hoa-hoc-12-chuong-5.jsp",
+      "duration_minutes": 45,
+      "part1": [
+        {
+          "q": "Sức điện động chuẩn của pin Galvani được tính như thế nào?",
+          "options": [
+            "Bằng hiệu của thế điện cực chuẩn tương ứng của điện cực dương và điện cực âm.",
+            "Bằng tổng của thế điện cực chuẩn tương ứng của điện cực dương và điện cực âm.",
+            "Bằng tích của thế điện cực chuẩn tương ứng của điện cực dương và điện cực âm.",
+            "Bằng thương của thế điện cực chuẩn tương ứng của điện cực dương và điện cực âm."
+          ],
+          "ans": 0,
+          "exp": "(Đáp án do AI giải) $E^0_{pin} = E^0_{(+)} - E^0_{(-)}$.",
+          "lessonId": "cd5-pin-dien-hoa",
+          "level": "nb",
+          "ansSource": "ai",
+          "id": "auto-hoa-c1ca2c30-p1-01",
+          "lessonName": "Pin điện và điện phân"
+        },
+        {
+          "q": "Nhận xét nào sau đây đúng về quá trình điện phân ở hai điện cực?",
+          "options": [
+            "Cation nhường electron ở cathode.",
+            "Anion nhận electron ở anode.",
+            "Sự oxi hóa xảy ra ở anode.",
+            "Sự oxi hóa xảy ra ở cathode."
+          ],
+          "ans": 2,
+          "exp": "(Đáp án do AI giải) Tại anode luôn xảy ra quá trình oxi hóa, tại cathode luôn xảy ra quá trình khử.",
+          "lessonId": "cd5-pin-dien-hoa",
+          "level": "nb",
+          "ansSource": "ai",
+          "id": "auto-hoa-c1ca2c30-p1-02",
+          "lessonName": "Pin điện và điện phân"
+        },
+        {
+          "q": "Giá trị thế điện cực chuẩn của cặp oxi hoá - khử nào được quy ước bằng 0?",
+          "options": [
+            "$\\ce{Na+/Na}$.",
+            "$\\ce{2H+/H2}$.",
+            "$\\ce{Al^3+/Al}$.",
+            "$\\ce{Br2/2Br-}$.",
+            "D. Br2/2Br−."
+          ],
+          "ans": 1,
+          "exp": "(Đáp án do AI giải) Thế điện cực chuẩn của cặp $\\ce{2H+/H2}$ được quy ước bằng 0V.",
+          "lessonId": "cd5-pin-dien-hoa",
+          "level": "nb",
+          "ansSource": "ai",
+          "id": "auto-hoa-c1ca2c30-p1-03",
+          "lessonName": "Pin điện và điện phân",
+          "_canKiemTra": [
+            "không đủ 4 phương án khác nhau"
+          ]
+        },
+        {
+          "q": "Ở điều kiện chuẩn, $\\ce{Fe}$ khử được ion kim loại nào sau đây trong dung dịch?",
+          "options": [
+            "$\\ce{Be^2+}$.",
+            "$\\ce{Al^3+}$.",
+            "$\\ce{Na+}$.",
+            "$\\ce{Ag+}$.",
+            "D. Ag+."
+          ],
+          "ans": 3,
+          "exp": "(Đáp án do AI giải) $\\ce{Fe}$ đứng sau $\\ce{Be, Al, Na}$ và đứng trước $\\ce{Ag}$ trong dãy hoạt động hóa học, nên $\\ce{Fe}$ khử được $\\ce{Ag+}$.",
+          "lessonId": "cd5-pin-dien-hoa",
+          "level": "th",
+          "ansSource": "ai",
+          "id": "auto-hoa-c1ca2c30-p1-04",
+          "lessonName": "Pin điện và điện phân",
+          "_canKiemTra": [
+            "không đủ 4 phương án khác nhau"
+          ]
+        },
+        {
+          "q": "Trong các ion: $\\ce{Ag+, Al^3+, Mg^2+, Cu^2+}$, ion nào có tính oxi hoá mạnh nhất ở điều kiện chuẩn?",
+          "options": [
+            "$\\ce{Ag+}$.",
+            "$\\ce{Al^3+}$.",
+            "$\\ce{Cu^2+}$.",
+            "$\\ce{Mg^2+}$.",
+            "D. Mg2+."
+          ],
+          "ans": 0,
+          "exp": "(Đáp án do AI giải) Trong dãy điện hóa, ion $\\ce{Ag+}$ đứng sau cùng trong các ion đã cho nên có tính oxi hóa mạnh nhất.",
+          "lessonId": "cd5-pin-dien-hoa",
+          "level": "nb",
+          "ansSource": "ai",
+          "id": "auto-hoa-c1ca2c30-p1-05",
+          "lessonName": "Pin điện và điện phân",
+          "_canKiemTra": [
+            "không đủ 4 phương án khác nhau"
+          ]
+        },
+        {
+          "q": "Ở điều kiện chuẩn, kim loại nào sau đây khử được ion $\\ce{H+}$ thành $\\ce{H2}$?",
+          "options": [
+            "$\\ce{Fe}$.",
+            "$\\ce{Ag}$.",
+            "$\\ce{Hg}$.",
+            "$\\ce{Au}$.",
+            "D. Au."
+          ],
+          "ans": 0,
+          "exp": "(Đáp án do AI giải) Kim loại đứng trước hydrogen trong dãy điện hóa (có $E^0 < 0$) mới khử được $\\ce{H+}$. $\\ce{Fe}$ có $E^0 = -0,44V$.",
+          "lessonId": "cd5-pin-dien-hoa",
+          "level": "nb",
+          "ansSource": "ai",
+          "id": "auto-hoa-c1ca2c30-p1-06",
+          "lessonName": "Pin điện và điện phân",
+          "_canKiemTra": [
+            "không đủ 4 phương án khác nhau"
+          ]
+        },
+        {
+          "q": "Hiện tượng nào sau đây sẽ xảy ra khi dùng một chiếc thìa bằng đồng khuấy vào cốc chứa dung dịch aluminium nitrate?",
+          "options": [
+            "Chiếc thìa bị phủ một lớp nhôm.",
+            "Một hỗn hợp đồng và nhôm được tạo thành.",
+            "Dung dịch trở nên xanh.",
+            "Không biến đổi hóa học nào xảy ra."
+          ],
+          "ans": 3,
+          "exp": "(Đáp án do AI giải) $\\ce{Cu}$ đứng sau $\\ce{Al}$ nên không phản ứng với $\\ce{Al(NO3)3}$.",
+          "lessonId": "cd5-pin-dien-hoa",
+          "level": "th",
+          "ansSource": "ai",
+          "id": "auto-hoa-c1ca2c30-p1-07",
+          "lessonName": "Pin điện và điện phân"
+        },
+        {
+          "q": "Cho thứ tự sắp xếp một số cặp oxi hoá – khử trong dãy điện hoá: $\\ce{Al^3+/Al, Fe^2+/Fe, Sn^2+/Sn, Cu^2+/Cu}$. Kim loại nào sau đây có phản ứng với dung dịch muối tương ứng?",
+          "options": [
+            "$\\ce{Fe}$ và $\\ce{Al2(SO4)3}$.",
+            "$\\ce{Sn}$ và $\\ce{FeCl2}$.",
+            "$\\ce{Fe}$ và $\\ce{CuCl2}$.",
+            "$\\ce{Cu}$ và $\\ce{SnSO4}$."
+          ],
+          "ans": 2,
+          "exp": "(Đáp án do AI giải) Theo quy tắc alpha, $\\ce{Fe}$ khử được $\\ce{Cu^2+}$ vì cặp $\\ce{Cu^2+/Cu}$ đứng sau cặp $\\ce{Fe^2+/Fe}$.",
+          "lessonId": "cd5-pin-dien-hoa",
+          "level": "th",
+          "ansSource": "ai",
+          "id": "auto-hoa-c1ca2c30-p1-08",
+          "lessonName": "Pin điện và điện phân"
+        },
+        {
+          "q": "Cho một pin điện hóa được tạo bởi các cặp oxi hóa – khử $\\ce{Fe^2+/Fe}$ và $\\ce{Ag+/Ag}$ ở điều kiện chuẩn. Quá trình xảy ra ở cực âm khi pin hoạt động là",
+          "options": [
+            "$\\ce{Fe -> Fe^2+ + 2e}$.",
+            "$\\ce{Fe^2+ + 2e -> Fe}$.",
+            "$\\ce{Ag+ + 1e -> Ag}$.",
+            "$\\ce{Ag -> Ag+ + 1e}$."
+          ],
+          "ans": 0,
+          "exp": "(Đáp án do AI giải) Cực âm (anode) là nơi xảy ra quá trình oxi hóa kim loại mạnh hơn: $\\ce{Fe -> Fe^2+ + 2e}$.",
+          "lessonId": "cd5-pin-dien-hoa",
+          "level": "th",
+          "ansSource": "ai",
+          "id": "auto-hoa-c1ca2c30-p1-09",
+          "lessonName": "Pin điện và điện phân"
+        },
+        {
+          "q": "Ion kim loại nào sau đây bị điện phân trong dung dịch (với điện cực graphite)?",
+          "options": [
+            "$\\ce{Na+}$.",
+            "$\\ce{Cu^2+}$.",
+            "$\\ce{Ca^2+}$.",
+            "$\\ce{K+}$."
+          ],
+          "ans": 1,
+          "exp": "(Đáp án do AI giải) Các ion kim loại kiềm, kiềm thổ và nhôm không bị điện phân trong dung dịch nước.",
+          "lessonId": "cd5-pin-dien-hoa",
+          "level": "nb",
+          "ansSource": "ai",
+          "id": "auto-hoa-c1ca2c30-p1-10",
+          "lessonName": "Pin điện và điện phân"
+        },
+        {
+          "q": "Cho phản ứng hoá học: $\\ce{Cu + 2Ag+ -> Cu^2+ + 2Ag}$. Phát biểu nào sau đây về phản ứng trên là đúng?",
+          "options": [
+            "$\\ce{Cu}$ có tính khử yếu hơn $\\ce{Ag}$.",
+            "$\\ce{Cu}$ là chất khử, $\\ce{Ag+}$ là chất oxi hoá.",
+            "$\\ce{Ag+}$ khử $\\ce{Cu}$ thành $\\ce{Cu^2+}$.",
+            "$\\ce{Cu^2+}$ có tính oxi hoá mạnh hơn $\\ce{Ag+}$."
+          ],
+          "ans": 1,
+          "exp": "(Đáp án do AI giải) $\\ce{Cu}$ nhường electron (chất khử), $\\ce{Ag+}$ nhận electron (chất oxi hóa).",
+          "lessonId": "cd5-pin-dien-hoa",
+          "level": "th",
+          "ansSource": "ai",
+          "id": "auto-hoa-c1ca2c30-p1-11",
+          "lessonName": "Pin điện và điện phân"
+        },
+        {
+          "q": "Thứ tự một số cặp oxi hoá - khử trong dãy điện hoá như sau: $\\ce{Mg^2+/Mg; Fe^2+/Fe; Cu^2+/Cu; Fe^3+/Fe^2+; Ag+/Ag}$. Dãy chỉ gồm các chất, ion tác dụng được với ion $\\ce{Fe^3+}$ trong dung dịch là",
+          "options": [
+            "$\\ce{Fe, Cu, Ag+}$.",
+            "$\\ce{Mg, Fe^2+, Ag}$.",
+            "$\\ce{Mg, Cu, Cu^2+}$.",
+            "$\\ce{Mg, Fe, Cu}$."
+          ],
+          "ans": 3,
+          "exp": "(Đáp án do AI giải) Các kim loại đứng trước cặp $\\ce{Fe^3+/Fe^2+}$ sẽ khử được $\\ce{Fe^3+}$.",
+          "lessonId": "cd5-pin-dien-hoa",
+          "level": "th",
+          "ansSource": "ai",
+          "id": "auto-hoa-c1ca2c30-p1-12",
+          "lessonName": "Pin điện và điện phân"
+        },
+        {
+          "q": "Cho từ từ đến dư kim loại $\\ce{X}$ vào dung dịch $\\ce{FeCl3}$, sau khi phản ứng xảy ra hoàn toàn thu được dung dịch $\\ce{Y}$ chứa hai muối. $\\ce{X}$ là kim loại nào sau đây?",
+          "options": [
+            "$\\ce{Cu}$.",
+            "$\\ce{Na}$.",
+            "$\\ce{Mg}$.",
+            "$\\ce{Zn}$."
+          ],
+          "ans": 0,
+          "exp": "(Đáp án do AI giải) $\\ce{Cu + 2FeCl3 -> CuCl2 + 2FeCl2}$. Dung dịch chứa 2 muối là $\\ce{CuCl2}$ và $\\ce{FeCl2}$. Các kim loại $\\ce{Mg, Zn}$ dư sẽ khử $\\ce{Fe^3+}$ về tận $\\ce{Fe}$.",
+          "lessonId": "cd5-pin-dien-hoa",
+          "level": "th",
+          "ansSource": "ai",
+          "id": "auto-hoa-c1ca2c30-p1-13",
+          "lessonName": "Pin điện và điện phân"
+        },
+        {
+          "q": "Khi điện phân dung dịch $\\ce{CuSO4}$, ion nào sẽ điện phân đầu tiên ở cathode?",
+          "options": [
+            "$\\ce{Cu^2+}$.",
+            "$\\ce{H+}$ (của nước).",
+            "$\\ce{SO4^2-}$.",
+            "$\\ce{OH-}$ (của nước)."
+          ],
+          "ans": 0,
+          "exp": "(Đáp án do AI giải) Ở cathode, ion có tính oxi hóa mạnh hơn sẽ bị khử trước. $\\ce{Cu^2+}$ có tính oxi hóa mạnh hơn nước.",
+          "lessonId": "cd5-pin-dien-hoa",
+          "level": "nb",
+          "ansSource": "ai",
+          "id": "auto-hoa-c1ca2c30-p1-14",
+          "lessonName": "Pin điện và điện phân"
+        },
+        {
+          "q": "Một học sinh thực hiện ba thí nghiệm và quan sát được các hiện tượng như sau:\n(1) Đồng kim loại không phản ứng được với dung dịch $\\ce{Pb(NO3)2}$ 1M.\n(2) Chì kim loại tan trong dung dịch $\\ce{AgNO3}$ 1M và xuất hiện tinh thể $\\ce{Ag}$.\n(3) Bạc kim loại không phản ứng với dung dịch $\\ce{Cu(NO3)2}$ 1M.\nTrật tự nào sau đây thể hiện đúng mức độ hoạt động của 3 kim loại?",
+          "options": [
+            "$\\ce{Cu > Pb > Ag}$.",
+            "$\\ce{Pb > Cu > Ag}$.",
+            "$\\ce{Cu > Ag > Pb}$.",
+            "$\\ce{Pb > Ag > Cu}$."
+          ],
+          "ans": 1,
+          "exp": "(Đáp án do AI giải) (1) $\\ce{Pb > Cu}$; (2) $\\ce{Pb > Ag}$; (3) $\\ce{Cu > Ag}$. Vậy $\\ce{Pb > Cu > Ag}$.",
+          "lessonId": "cd5-pin-dien-hoa",
+          "level": "th",
+          "ansSource": "ai",
+          "id": "auto-hoa-c1ca2c30-p1-15",
+          "lessonName": "Pin điện và điện phân"
+        },
+        {
+          "q": "Thứ tự một số cặp oxi hoá - khử trong dãy điện hoá như sau: $\\ce{Fe^2+/Fe; Cu^2+/Cu; Fe^3+/Fe^2+}$. Cặp chất không phản ứng với nhau là",
+          "options": [
+            "dung dịch $\\ce{FeCl2}$ và dung dịch $\\ce{CuCl2}$.",
+            "$\\ce{Cu}$ và dung dịch $\\ce{FeCl3}$.",
+            "$\\ce{Fe}$ và dung dịch $\\ce{CuCl2}$.",
+            "$\\ce{Fe}$ và dung dịch $\\ce{FeCl3}$."
+          ],
+          "ans": 0,
+          "exp": "(Đáp án do AI giải) $\\ce{Fe^2+}$ không khử được $\\ce{Cu^2+}$ vì cặp $\\ce{Fe^3+/Fe^2+}$ đứng sau cặp $\\ce{Cu^2+/Cu}$.",
+          "lessonId": "cd5-pin-dien-hoa",
+          "level": "th",
+          "ansSource": "ai",
+          "id": "auto-hoa-c1ca2c30-p1-16",
+          "lessonName": "Pin điện và điện phân"
+        },
+        {
+          "q": "Thế điện cực chuẩn của các cặp oxi hoá - khử của kim loại $\\ce{M+/M}$ và $\\ce{R^2+/R}$ lần lượt là +0,799 V và +0,34 V. Nhận xét nào sau đây là đúng ở điều kiện chuẩn?",
+          "options": [
+            "$\\ce{M}$ khử được ion $\\ce{H+}$ thành $\\ce{H2}$.",
+            "$\\ce{R}$ khử được ion $\\ce{M+}$ thành $\\ce{M}$.",
+            "$\\ce{M}$ có tính khử mạnh hơn $\\ce{R}$.",
+            "$\\ce{M+}$ có tính oxi hoá yếu hơn $\\ce{R^2+}$."
+          ],
+          "ans": 1,
+          "exp": "(Đáp án do AI giải) $E^0$ càng nhỏ tính khử càng mạnh. $E^0_R < E^0_M$ nên $\\ce{R}$ khử được $\\ce{M+}$.",
+          "lessonId": "cd5-pin-dien-hoa",
+          "level": "th",
+          "ansSource": "ai",
+          "id": "auto-hoa-c1ca2c30-p1-17",
+          "lessonName": "Pin điện và điện phân"
+        },
+        {
+          "q": "Trong công nghiệp, việc tinh chế đồng từ đồng thô được thực hiện bằng phương pháp điện phân dung dịch với anode làm bằng",
+          "options": [
+            "graphite.",
+            "đồng thô.",
+            "platinum.",
+            "thép."
+          ],
+          "ans": 1,
+          "exp": "(Đáp án do AI giải) Anode tan làm bằng đồng thô để hòa tan $\\ce{Cu}$ vào dung dịch, sau đó $\\ce{Cu^2+}$ bám vào cathode tinh khiết.",
+          "lessonId": "cd5-pin-dien-hoa",
+          "level": "nb",
+          "ansSource": "ai",
+          "id": "auto-hoa-c1ca2c30-p1-18",
+          "lessonName": "Pin điện và điện phân"
+        }
+      ],
+      "part2": [
+        {
+          "q": "Cho sơ đồ pin Galvani $\\ce{Zn-Cu}$ ở điều kiện chuẩn như hình vẽ:",
+          "statements": [
+            {
+              "text": "a. Tại cathode của pin xảy ra quá trình $\\ce{Cu -> Cu^2+ + 2e}$.",
+              "ans": false
+            },
+            {
+              "text": "b. Thế điện cực chuẩn của cặp $\\ce{Cu^2+/Cu}$ có giá trị bằng 1,102 V.",
+              "ans": false
+            },
+            {
+              "text": "c. Dòng điện trong pin có chiều từ điện cực $\\ce{Cu}$ sang điện cực $\\ce{Zn}$.",
+              "ans": true
+            },
+            {
+              "text": "d. Phản ứng xảy ra trong pin là $\\ce{Zn + Cu^2+ -> Zn^2+ + Cu}$.",
+              "ans": true
+            }
+          ],
+          "exp": "a sai vì cathode xảy ra quá trình khử $\\ce{Cu^2+ + 2e -> Cu}$. b sai vì 1,1V là sức điện động của pin. c đúng vì dòng điện ngược chiều dòng electron. d đúng.",
+          "lessonId": "cd5-pin-dien-hoa",
+          "level": "th",
+          "id": "auto-hoa-c1ca2c30-p2-01",
+          "lessonName": "Pin điện và điện phân",
+          "_canKiemTra": [
+            "chưa có đáp án xác thực",
+            "câu phụ thuộc hình ảnh cần kiểm tra"
+          ]
+        },
+        {
+          "q": "Nhúng thanh kẽm và thanh đồng (không tiếp xúc với nhau) vào cốc đựng dung dịch $\\ce{H2SO4}$ loãng. Nối thanh kẽm và thanh đồng bằng dây dẫn (có một khóa X).",
+          "statements": [
+            {
+              "text": "a. Khi thay thanh $\\ce{Cu}$ bằng thanh $\\ce{Mg}$, thanh $\\ce{Zn}$ vẫn bị ăn mòn điện hóa.",
+              "ans": false
+            },
+            {
+              "text": "b. Khi chưa đóng khóa X xảy ra ăn mòn hóa học.",
+              "ans": true
+            },
+            {
+              "text": "c. Tốc độ bọt khí thoát ra khi mở khóa X và khi đóng khóa X là như nhau.",
+              "ans": false
+            },
+            {
+              "text": "d. Khi đóng khóa X, xảy ra ăn mòn điện hóa và thanh $\\ce{Zn}$ bị ăn mòn.",
+              "ans": true
+            }
+          ],
+          "exp": "a sai vì $\\ce{Mg}$ mạnh hơn $\\ce{Zn}$ nên $\\ce{Mg}$ bị ăn mòn. b đúng. c sai vì ăn mòn điện hóa khí thoát ra nhanh hơn. d đúng.",
+          "lessonId": "cd5-pin-dien-hoa",
+          "level": "th",
+          "id": "auto-hoa-c1ca2c30-p2-02",
+          "lessonName": "Pin điện và điện phân",
+          "_canKiemTra": [
+            "chưa có đáp án xác thực",
+            "câu phụ thuộc hình ảnh cần kiểm tra"
+          ]
+        },
+        {
+          "q": "Tiến hành điện phân dung dịch $\\ce{NaCl}$ bão hoà với điện cực trơ, không sử dụng màng ngăn xốp.",
+          "statements": [
+            {
+              "text": "a. Dung dịch thu được sau điện phân có khả năng tẩy màu.",
+              "ans": true
+            },
+            {
+              "text": "b. Thí nghiệm trên được sử dụng để điều chế kim loại $\\ce{Na}$ trong công nghiệp.",
+              "ans": false
+            },
+            {
+              "text": "c. Quá trình xảy ra tại cathode là: $\\ce{2H2O -> O2 + 4H+ + 4e}$.",
+              "ans": false
+            },
+            {
+              "text": "d. Quá trình xảy ra tại anode là: $\\ce{2H2O + 2e -> H2 + 2OH-}$.",
+              "ans": false
+            }
+          ],
+          "exp": "a đúng vì tạo ra nước Javel ($\\ce{Cl2}$ phản ứng với $\\ce{NaOH}$). b sai vì điều chế $\\ce{Na}$ phải điện phân nóng chảy. c, d sai vì cathode xảy ra quá trình khử nước, anode xảy ra quá trình oxi hóa $\\ce{Cl-}$.",
+          "lessonId": "cd5-pin-dien-hoa",
+          "level": "th",
+          "id": "auto-hoa-c1ca2c30-p2-03",
+          "lessonName": "Pin điện và điện phân",
+          "_canKiemTra": [
+            "chưa có đáp án xác thực",
+            "câu phụ thuộc hình ảnh cần kiểm tra"
+          ]
+        },
+        {
+          "q": "Sử dụng thiết bị thực hiện mạ một chiếc thìa bằng kim loại bạc.",
+          "statements": [
+            {
+              "text": "a. Bạc sẽ bám lên chiếc thìa bởi vì bạc là kim loại rất hoạt động.",
+              "ans": false
+            },
+            {
+              "text": "b. Dung dịch điện phân là muối bạc tan tốt trong nước.",
+              "ans": true
+            },
+            {
+              "text": "c. Điện cực kim loại được làm bằng bạc.",
+              "ans": true
+            },
+            {
+              "text": "d. Chiếc thìa được nối với cực âm của nguồn điện.",
+              "ans": true
+            }
+          ],
+          "exp": "a sai vì bạc là kim loại kém hoạt động. b, c, d là các nguyên tắc cơ bản của mạ điện.",
+          "lessonId": "cd5-pin-dien-hoa",
+          "level": "th",
+          "id": "auto-hoa-c1ca2c30-p2-04",
+          "lessonName": "Pin điện và điện phân",
+          "_canKiemTra": [
+            "chưa có đáp án xác thực",
+            "câu phụ thuộc hình ảnh cần kiểm tra"
+          ]
+        }
+      ],
+      "part3": [
+        {
+          "q": "Sức điện động của pin điện hóa $\\ce{Zn-SHE}$ có giá trị là 0,76V. Tính thế điện cực chuẩn (theo V) của cặp $\\ce{Zn^2+/Zn}$. (Làm tròn kết quả đến hàng phần mười)",
+          "ans": "-0.8",
+          "exp": "$E^0_{pin} = E^0_{H+/H2} - E^0_{Zn2+/Zn} \\Rightarrow 0,76 = 0 - E^0_{Zn2+/Zn} \\Rightarrow E^0_{Zn2+/Zn} = -0,76V \\approx -0,8V$.",
+          "lessonId": "cd5-pin-dien-hoa",
+          "level": "vd",
+          "id": "auto-hoa-c1ca2c30-p3-01",
+          "lessonName": "Pin điện và điện phân",
+          "_canKiemTra": [
+            "chưa có đáp án xác thực",
+            "câu phụ thuộc hình ảnh cần kiểm tra"
+          ]
+        },
+        {
+          "q": "Cho các pin điện hoá và sức điện động chuẩn tương ứng: Pin $\\ce{X-Y}$ (0,32V), $\\ce{T-X}$ (0,46V), $\\ce{Z-X}$ (1,24V). Sắp xếp các kim loại theo chiều giảm dần tính khử từ trái sang phải thành một bộ 4 số (Ví dụ 1324, 4321,…).",
+          "ans": "3412",
+          "exp": "Giả sử kim loại đứng trước là anode. $E^0_Y - E^0_X = 0,32$; $E^0_X - E^0_T = 0,46$; $E^0_X - E^0_Z = 1,24$. Thứ tự $E^0$: $Z < T < X < Y$. Tính khử: $Z > T > X > Y$. Thứ tự số: 3-4-1-2.",
+          "lessonId": "cd5-pin-dien-hoa",
+          "level": "vd",
+          "id": "auto-hoa-c1ca2c30-p3-02",
+          "lessonName": "Pin điện và điện phân",
+          "_canKiemTra": [
+            "chưa có đáp án xác thực",
+            "hai lần giải AI không khớp (lần 2: None)"
+          ]
+        },
+        {
+          "q": "Tính điện năng (theo kWh) đã sử dụng điều chế 1 kg $\\ce{Ca}$ bằng điện phân nóng chảy $\\ce{CaCl2}$ ($U = 25V$, $H = 80\\%$). (Làm tròn kết quả đến hàng phần mười)",
+          "ans": "41.9",
+          "exp": "$n_{Ca} = 25$ mol $\\Rightarrow n_e = 50$ mol. $A = U \\cdot n_e \\cdot F = 25 \\cdot 50 \\cdot 96485 = 120606250$ J. Đổi ra kWh: $120606250 / 3600000 = 33,5$ kWh. Thực tế: $33,5 / 0,8 = 41,875 \\approx 41,9$ kWh.",
+          "lessonId": "cd5-pin-dien-hoa",
+          "level": "vdc",
+          "id": "auto-hoa-c1ca2c30-p3-03",
+          "lessonName": "Pin điện và điện phân",
+          "_canKiemTra": [
+            "chưa có đáp án xác thực",
+            "hai lần giải AI không khớp (lần 2: None)"
+          ]
+        },
+        {
+          "q": "Nếu dòng điện có cường độ 1,5 A chạy qua dung dịch $\\ce{NiSO4}$ trong 2 giờ thì khối lượng nickel được mạ lên vật là bao nhiêu gam? (Làm tròn kết quả đến hàng phần mười)",
+          "ans": "3.3",
+          "exp": "$m = \\frac{AIt}{nF} = \\frac{58,7 \\cdot 1,5 \\cdot 7200}{2 \\cdot 96500} \\approx 3,285 \\approx 3,3$ g.",
+          "lessonId": "cd5-pin-dien-hoa",
+          "level": "vd",
+          "id": "auto-hoa-c1ca2c30-p3-04",
+          "lessonName": "Pin điện và điện phân",
+          "_canKiemTra": [
+            "chưa có đáp án xác thực",
+            "hai lần giải AI không khớp (lần 2: None)"
+          ]
+        },
+        {
+          "q": "Tính tỉ lệ hao hụt của nhôm trong quá trình tinh chế bauxite (10% kaolin), biết silic được loại bỏ ở dạng bùn aluminosilicate $\\ce{Na6Al6Si5O22.5H2O}$. (Làm tròn kết quả đến hàng phần trăm)",
+          "ans": "7.55",
+          "exp": "Tính số mol $\\ce{Si}$ từ 10g kaolin, sau đó tính số mol $\\ce{Al}$ bị kéo theo bùn theo tỉ lệ $\\ce{Al:Si} = 6:5$. Chia cho tổng số mol $\\ce{Al}$ ban đầu.",
+          "lessonId": "cd5-pin-dien-hoa",
+          "level": "vdc",
+          "id": "auto-hoa-c1ca2c30-p3-05",
+          "lessonName": "Pin điện và điện phân",
+          "_canKiemTra": [
+            "chưa có đáp án xác thực",
+            "hai lần giải AI không khớp (lần 2: None)"
+          ]
+        },
+        {
+          "q": "Cần mạ $\\ce{Ag}$ lên đĩa bán kính 20cm, dày 0,01mm. $I = 2A$, $D_{Ag} = 10,5 g/cm^3$. Thời gian $t$ (giờ) là bao nhiêu? (Làm tròn kết quả đến hàng phần trăm)",
+          "ans": "1.64",
+          "exp": "$V = \\pi r^2 h = 3,14 \\cdot 20^2 \\cdot 0,001 = 1,256 cm^3$. $m = V \\cdot D = 13,188$ g. $t = \\frac{mFn}{AI} = \\frac{13,188 \\cdot 96500 \\cdot 1}{108 \\cdot 2} = 5891,5$ s $\\approx 1,636$ h $\\approx 1,64$ h.",
+          "lessonId": "cd5-pin-dien-hoa",
+          "level": "vdc",
+          "id": "auto-hoa-c1ca2c30-p3-06",
+          "lessonName": "Pin điện và điện phân",
+          "_canKiemTra": [
+            "chưa có đáp án xác thực",
+            "câu phụ thuộc hình ảnh cần kiểm tra"
+          ]
+        }
+      ],
+      "total_questions": 28
+    }
+  ]
+}

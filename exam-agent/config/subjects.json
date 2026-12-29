@@ -1,0 +1,155 @@
+{
+  "global": {
+    "max_exams_per_web_per_day": 1,
+    "deadline_warning_days": 14,
+    "quotas": {
+      "main": { "chapter": 5, "exam": 10, "thpt": 30 },
+      "sub": { "chapter": 2, "exam": 5, "thpt": 15 }
+    },
+    "trusted_domains": [
+      "edu.vn",
+      "vndethi.com",
+      "thuvienhoclieu.com",
+      "loigiaihay.com",
+      "vietjack.com"
+    ]
+  },
+  "subjects": [
+    {
+      "id": "hoa",
+      "name": "Hóa học 12",
+      "repo": "riwiku/hoaV2",
+      "branch": "main",
+      "tier": "main",
+      "enabled": true,
+      "formula_style": "chemistry",
+      "lessons": {
+        "cd1-ester-lipid": "Ester - Lipid",
+        "cd2-carbohydrate": "Carbohydrate",
+        "cd3-amine-amino-acid-protein": "Amine - Amino acid - Protein",
+        "cd4-polymer": "Polymer",
+        "cd5-pin-dien-hoa": "Pin điện và điện phân",
+        "cd6-dai-cuong-kim-loai": "Đại cương về kim loại",
+        "cd7-nhom-ia-iia": "Nguyên tố nhóm IA và IIA",
+        "cd8-kim-loai-chuyen-tiep-phuc-chat": "Kim loại chuyển tiếp dãy thứ nhất và phức chất"
+      },
+      "sources": [
+        "https://vndethi.com/chuyen-muc/de-thi-giua-ki-1-hoa-hoc-12/",
+        "https://vndethi.com/chuyen-muc/de-thi-cuoi-ki-1-hoa-hoc-12/",
+        "https://vndethi.com/chuyen-muc/de-thi-giua-ki-2-hoa-hoc-12/",
+        "https://vndethi.com/chuyen-muc/de-thi-cuoi-ki-2-hoa-hoc-12/",
+        "https://vndethi.com/chuyen-muc/de-thi-thpt-mon-hoa-hoc/"
+      ],
+      "schedule": {
+        "chapters": [
+          { "id": "cd1-ester-lipid", "name": "Chương 1: Ester - Lipid", "start_date": "2026-09-05", "end_date": "2026-09-30", "keywords": ["đề kiểm tra hóa 12 chương ester lipid có đáp án"] },
+          { "id": "cd2-carbohydrate", "name": "Chương 2: Carbohydrate", "start_date": "2026-10-01", "end_date": "2026-10-25", "keywords": ["đề kiểm tra hóa 12 chương carbohydrate có đáp án"] },
+          { "id": "cd3-amine-amino-acid-protein", "name": "Chương 3: Hợp chất chứa nitrogen", "start_date": "2026-10-26", "end_date": "2026-11-25", "keywords": ["đề kiểm tra hóa 12 chương amine amino acid peptide protein có đáp án"] },
+          { "id": "cd4-polymer", "name": "Chương 4: Polymer", "start_date": "2026-11-26", "end_date": "2026-12-15", "keywords": ["đề kiểm tra hóa 12 chương polymer có đáp án"] },
+          { "id": "cd5-pin-dien-hoa", "name": "Chương 5: Pin điện và điện phân", "start_date": "2026-12-16", "end_date": "2027-01-20", "keywords": ["đề kiểm tra hóa 12 chương pin điện và điện phân có đáp án"] },
+          { "id": "cd6-dai-cuong-kim-loai", "name": "Chương 6: Đại cương kim loại", "start_date": "2027-01-21", "end_date": "2027-02-25", "keywords": ["đề kiểm tra hóa 12 chương đại cương kim loại có đáp án"] },
+          { "id": "cd7-nhom-ia-iia", "name": "Chương 7: Nhóm IA - IIA", "start_date": "2027-02-26", "end_date": "2027-03-25", "keywords": ["đề kiểm tra hóa 12 chương kim loại nhóm IA IIA có đáp án"] },
+          { "id": "cd8-kim-loai-chuyen-tiep-phuc-chat", "name": "Chương 8: Kim loại chuyển tiếp & phức chất", "start_date": "2027-03-26", "end_date": "2027-04-20", "keywords": ["đề kiểm tra hóa 12 chương kim loại chuyển tiếp và phức chất có đáp án"] }
+        ],
+        "exams": [
+          { "id": "gk1", "name": "Giữa kỳ 1", "exam_date": "2026-11-05", "keywords": ["đề giữa kì 1 hóa học 12 có đáp án pdf"] },
+          { "id": "ck1", "name": "Cuối kỳ 1", "exam_date": "2026-12-28", "keywords": ["đề cuối kì 1 hóa học 12 có đáp án pdf"] },
+          { "id": "gk2", "name": "Giữa kỳ 2", "exam_date": "2027-03-15", "keywords": ["đề giữa kì 2 hóa học 12 có đáp án pdf"] },
+          { "id": "ck2", "name": "Cuối kỳ 2", "exam_date": "2027-05-05", "keywords": ["đề cuối kì 2 hóa học 12 có đáp án pdf"] }
+        ],
+        "thpt": {
+          "start_date": "2027-05-06",
+          "exam_date": "2027-06-26",
+          "keywords": ["đề thi thử tốt nghiệp THPT 2027 môn hóa học sở giáo dục"]
+        }
+      }
+    },
+    {
+      "id": "vat-li",
+      "name": "Vật lí 12",
+      "repo": "riwiku/vatli12",
+      "branch": "main",
+      "tier": "main",
+      "enabled": true,
+      "formula_style": "latex",
+      "lessons": {
+        "cd1-vat-li-nhiet": "Vật lí nhiệt",
+        "cd2-khi-li-tuong": "Khí lí tưởng",
+        "cd3-tu-truong": "Từ trường",
+        "cd4-vat-li-hat-nhan": "Vật lí hạt nhân"
+      },
+      "sources": [
+        "https://vndethi.com/chuyen-muc/de-thi-giua-ki-1-vat-ly-12/",
+        "https://vndethi.com/chuyen-muc/de-thi-cuoi-ki-1-vat-ly-12/",
+        "https://vndethi.com/chuyen-muc/de-thi-giua-ki-2-vat-ly-12/",
+        "https://vndethi.com/chuyen-muc/de-thi-cuoi-ki-2-vat-ly-12/",
+        "https://vndethi.com/chuyen-muc/de-thi-thpt-mon-vat-ly/"
+      ],
+      "schedule": {
+        "chapters": [
+          { "id": "cd1-vat-li-nhiet", "name": "Chương 1: Vật lí nhiệt", "start_date": "2026-09-05", "end_date": "2026-10-30", "keywords": ["đề kiểm tra vật lí 12 chương vật lí nhiệt có đáp án"] },
+          { "id": "cd2-khi-li-tuong", "name": "Chương 2: Khí lí tưởng", "start_date": "2026-11-01", "end_date": "2026-12-20", "keywords": ["đề kiểm tra vật lí 12 chương khí lí tưởng có đáp án"] },
+          { "id": "cd3-tu-truong", "name": "Chương 3: Từ trường", "start_date": "2027-01-05", "end_date": "2027-03-10", "keywords": ["đề kiểm tra vật lí 12 chương từ trường có đáp án"] },
+          { "id": "cd4-vat-li-hat-nhan", "name": "Chương 4: Vật lí hạt nhân", "start_date": "2027-03-11", "end_date": "2027-04-25", "keywords": ["đề kiểm tra vật lí 12 chương vật lí hạt nhân có đáp án"] }
+        ],
+        "exams": [
+          { "id": "gk1", "name": "Giữa kỳ 1", "exam_date": "2026-11-05", "keywords": ["đề giữa kì 1 vật lí 12 có đáp án pdf"] },
+          { "id": "ck1", "name": "Cuối kỳ 1", "exam_date": "2026-12-28", "keywords": ["đề cuối kì 1 vật lí 12 có đáp án pdf"] },
+          { "id": "gk2", "name": "Giữa kỳ 2", "exam_date": "2027-03-15", "keywords": ["đề giữa kì 2 vật lí 12 có đáp án pdf"] },
+          { "id": "ck2", "name": "Cuối kỳ 2", "exam_date": "2027-05-05", "keywords": ["đề cuối kì 2 vật lí 12 có đáp án pdf"] }
+        ],
+        "thpt": {
+          "start_date": "2027-05-06",
+          "exam_date": "2027-06-26",
+          "keywords": ["đề thi thử tốt nghiệp THPT 2027 môn vật lí sở giáo dục"]
+        }
+      }
+    },
+    {
+      "id": "lich-su",
+      "name": "Lịch sử 12",
+      "repo": "riwiku/Lich-su",
+      "branch": "main",
+      "tier": "sub",
+      "enabled": true,
+      "formula_style": "plain",
+      "lessons": {
+        "cd1-the-gioi-trong-va-sau-ct-lanh": "Thế giới trong và sau Chiến tranh lạnh",
+        "cd2-asean": "ASEAN: Những chặng đường lịch sử",
+        "cd3-cach-mang-thang-tam-1945": "Cách mạng tháng Tám năm 1945",
+        "cd4-khang-chien-chong-phap": "Cuộc kháng chiến chống thực dân Pháp (1945-1954)",
+        "cd5-khang-chien-chong-my": "Cuộc kháng chiến chống Mỹ, cứu nước (1954-1975)",
+        "cd6-bao-ve-to-quoc": "Đấu tranh bảo vệ Tổ quốc từ sau 4/1975",
+        "cd7-doi-moi": "Công cuộc Đổi mới ở Việt Nam từ năm 1986 đến nay",
+        "cd8-hoat-dong-doi-ngoai": "Lịch sử đối ngoại của Việt Nam thời cận - hiện đại",
+        "cd9-ho-chi-minh": "Hồ Chí Minh trong lịch sử Việt Nam"
+      },
+      "sources": [
+        "https://vndethi.com/chuyen-muc/de-thi-giua-ki-1-lich-su-12/",
+        "https://vndethi.com/chuyen-muc/de-thi-cuoi-ki-1-lich-su-12/",
+        "https://vndethi.com/chuyen-muc/de-thi-giua-ki-2-lich-su-12/",
+        "https://vndethi.com/chuyen-muc/de-thi-cuoi-ki-2-lich-su-12/",
+        "https://vndethi.com/chuyen-muc/de-thi-thpt-mon-lich-su/"
+      ],
+      "schedule": {
+        "chapters": [
+          { "id": "cd1-the-gioi-trong-va-sau-ct-lanh", "name": "Chủ đề 1: Thế giới trong và sau CT lạnh", "start_date": "2026-09-05", "end_date": "2026-10-10", "keywords": ["đề kiểm tra lịch sử 12 chủ đề 1 thế giới trong và sau chiến tranh lạnh có đáp án"] },
+          { "id": "cd2-asean", "name": "Chủ đề 2: ASEAN", "start_date": "2026-10-11", "end_date": "2026-11-10", "keywords": ["đề kiểm tra lịch sử 12 chủ đề 2 ASEAN có đáp án"] },
+          { "id": "cd3-cach-mang-thang-tam-1945", "name": "Chủ đề 3: Cách mạng tháng Tám & Kháng chiến", "start_date": "2026-11-11", "end_date": "2026-12-30", "keywords": ["đề kiểm tra lịch sử 12 cách mạng tháng tám kháng chiến chống pháp mỹ có đáp án"] },
+          { "id": "cd7-doi-moi", "name": "Chủ đề 4-6: Đổi mới, Đối ngoại, Hồ Chí Minh", "start_date": "2027-01-05", "end_date": "2027-04-20", "keywords": ["đề kiểm tra lịch sử 12 công cuộc đổi mới đối ngoại hồ chí minh có đáp án"] }
+        ],
+        "exams": [
+          { "id": "gk1", "name": "Giữa kỳ 1", "exam_date": "2026-11-05", "keywords": ["đề giữa kì 1 lịch sử 12 có đáp án pdf"] },
+          { "id": "ck1", "name": "Cuối kỳ 1", "exam_date": "2026-12-28", "keywords": ["đề cuối kì 1 lịch sử 12 có đáp án pdf"] },
+          { "id": "gk2", "name": "Giữa kỳ 2", "exam_date": "2027-03-15", "keywords": ["đề giữa kì 2 lịch sử 12 có đáp án pdf"] },
+          { "id": "ck2", "name": "Cuối kỳ 2", "exam_date": "2027-05-05", "keywords": ["đề cuối kì 2 lịch sử 12 có đáp án pdf"] }
+        ],
+        "thpt": {
+          "start_date": "2027-05-06",
+          "exam_date": "2027-06-26",
+          "keywords": ["đề thi thử tốt nghiệp THPT 2027 môn lịch sử sở giáo dục"]
+        }
+      }
+    }
+  ]
+}

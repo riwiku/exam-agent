@@ -2,9 +2,12 @@
   "hoa": {
     "processed_hashes": {
       "c97215fe72fb5fb884b803d3f3f04745f0c6836bfc970e68659bfdd718ea3772": "lỗi: AI dừng giữa chừng (MAX_TOKENS), cần tách nhỏ tài liệu",
-      "c1ca2c3077425ee67766b32aae64895c13eaab316f3f7d80076eb3c0214876c7": "28 câu, 14 câu cần duyệt -> review/hoa/"
+      "c1ca2c3077425ee67766b32aae64895c13eaab316f3f7d80076eb3c0214876c7": "28 câu, 14 câu cần duyệt -> review/hoa/",
+      "f7118519382925d5ea080621f3889f515041fd1d66bc00f02d66d8fe7046e4fb": "lỗi: AI dừng giữa chừng (MAX_TOKENS), cần tách nhỏ tài liệu",
+      "3eef405e569ff85bafd249a105f2753a0202b52ba9e1812a3d1bd310d78f1861": "không có câu hỏi hợp lệ"
     },
     "seen_urls": [
+      "https://tuyensinh.qui.edu.vn/uploads/news/2025_03/de-hoa-cum-truong-hai-duong.pdf",
       "https://vietjack.com/hoa-hoc-12-ct/de-kiem-tra-hoa-hoc-12-chuong-5.jsp",
       "https://vietjack.com/hoa-hoc-12-kn/de-kiem-tra-hoa-hoc-12-chuong-5.jsp"
     ],

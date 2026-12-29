@@ -3,8 +3,7 @@
   "results": [
     {
       "subject": "hoa",
-      "status": "needs_review",
-      "detail": "28 câu, 14 câu cần duyệt -> review/hoa/",
+      "status": "no_new_valid_exam",
       "warning": null
     }
   ],

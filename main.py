@@ -26,6 +26,43 @@ def load_json(path: Path, default: Any) -> Any:
     return json.loads(path.read_text(encoding="utf-8-sig"))
 
 
+def publish_reviewed(
+    review_dir: Path,
+    exams_dir: Path,
+    bank_dir: Path,
+    data_dir: Path,
+    repo_dir: Path,
+    subject: dict[str, Any],
+    dry_run: bool,
+) -> int:
+    """Xuất bản các đề trong review/<sid>/ đã được người dùng xóa cờ _canKiemTra."""
+    if not review_dir.exists():
+        return 0
+    published = 0
+    for f in sorted(review_dir.glob("*.json")):
+        try:
+            payload = json.loads(f.read_text(encoding="utf-8-sig"))
+            exam = payload["exams"][0]
+        except Exception:
+            continue
+        qs = [q for p in ("part1", "part2", "part3") for q in (exam.get(p) or [])]
+        if not qs or any("_canKiemTra" in q for q in qs):
+            continue
+        save_json(exams_dir / f.name, payload)
+        bank_qs = []
+        for part in (1, 2, 3):
+            for q in exam.get(f"part{part}") or []:
+                bank_qs.append(dict(q, id=f"{q['id']}-nh", part=part, source=exam.get("title", "")))
+        if bank_qs:
+            save_json(bank_dir / f.name, {"type": "question_bank", "questions": bank_qs})
+        regenerate_manifest(data_dir)
+        push_repo_changes(repo_dir, subject, f"Robot: xuất đề đã duyệt {exam.get('id', f.stem)}", dry_run=dry_run)
+        f.unlink()
+        published += 1
+        print(f"  [{subject['id']}] Đã xuất đề đã duyệt {f.name} -> data/exams/")
+    return published
+
+
 def process_subject(
     subject: dict[str, Any],
     global_cfg: dict[str, Any],
@@ -43,6 +80,7 @@ def process_subject(
     bank_dir = data_dir / "bank"
     images_dir = data_dir / "images"
     review_dir = ROOT / "review" / sid
+    publish_reviewed(review_dir, exams_dir, bank_dir, data_dir, repo_dir, subject, args.dry_run)
 
     phase = determine_phase(subject, global_cfg, exams_dir, today)
     if not phase:
@@ -72,6 +110,7 @@ def process_subject(
         seen_urls=seen_urls,
         max_candidates=5,
         local_only=args.local_only,
+        images_dir=images_dir,
     )
 
     if not candidates:
@@ -130,8 +169,8 @@ def process_subject(
             regenerate_manifest(data_dir)
             msg = f"{stats['total']} câu, {stats['flagged']} câu cần duyệt -> review/{sid}/"
             processed_hashes[digest] = msg
-            print(f"  [{sid}] {msg}")
-            return {"subject": sid, "status": "needs_review", "detail": msg, "warning": phase.warning_message}
+            print(f"  [{sid}] {msg} (thử tiếp nguồn khác...)")
+            continue
 
         save_json(exams_dir / f"{exam_id}.json", exams_payload)
         if bank_payload["questions"]:

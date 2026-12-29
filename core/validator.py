@@ -67,11 +67,27 @@ def collect_existing_fingerprints(*folders: Path) -> set[str]:
     return seen
 
 
+def clean_options(opts: Any) -> Any:
+    """Làm sạch tiền tố A./B./C./D. và loại bỏ phương án lặp nếu AI sinh dư."""
+    if not isinstance(opts, list):
+        return opts
+    cleaned: list[str] = []
+    seen_norm: set[str] = set()
+    for o in opts:
+        s = re.sub(r"^[A-Da-d][\.\):]\s*", "", str(o or "").strip()).strip()
+        n = norm_text(s)
+        if s and n not in seen_norm:
+            seen_norm.add(n)
+            cleaned.append(s)
+    return cleaned[:4] if len(cleaned) >= 4 else cleaned
+
+
 def validate_question(q: dict[str, Any], part: int, lessons: dict[str, str]) -> list[str]:
     issues: list[str] = []
     if not str(q.get("q", "")).strip():
         issues.append("thiếu nội dung câu")
     if part == 1:
+        q["options"] = clean_options(q.get("options"))
         opts = q.get("options")
         if not isinstance(opts, list) or len(opts) != 4 or len({str(o).strip() for o in opts}) != 4:
             issues.append("không đủ 4 phương án khác nhau")
@@ -91,7 +107,7 @@ def validate_question(q: dict[str, Any], part: int, lessons: dict[str, str]) -> 
         issues.append("level không hợp lệ (nb/th/vd/vdc)")
     if q.get("answerFromDocument") is not True:
         issues.append("chưa có đáp án xác thực")
-    if q.get("needsImage"):
+    if q.get("needsImage") and not q.get("image") and not q.get("images"):
         issues.append("câu phụ thuộc hình ảnh cần kiểm tra")
     return issues
 

@@ -7,11 +7,9 @@
       "sub": { "chapter": 2, "exam": 5, "thpt": 15 }
     },
     "trusted_domains": [
-      "edu.vn",
       "vndethi.com",
       "thuvienhoclieu.com",
-      "loigiaihay.com",
-      "vietjack.com"
+      "edu.vn"
     ]
   },
   "subjects": [

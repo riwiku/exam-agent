@@ -63,6 +63,20 @@ def is_trusted_domain(url: str, trusted_domains: list[str]) -> bool:
     return any(host == d.lower() or host.endswith("." + d.lower()) for d in trusted_domains)
 
 
+def _url_priority(url: str) -> tuple[int, int]:
+    """Ưu tiên file .pdf/.docx/.doc và các tên miền vndethi.com, thuvienhoclieu.com."""
+    parsed = urllib.parse.urlsplit(url)
+    host = (parsed.hostname or "").lower()
+    is_not_doc = 0 if parsed.path.lower().endswith((".pdf", ".docx", ".doc")) else 1
+    if "vndethi.com" in host or "thuvienhoclieu.com" in host:
+        domain_rank = 0
+    elif host.endswith(".edu.vn") or host == "edu.vn":
+        domain_rank = 1
+    else:
+        domain_rank = 2
+    return (domain_rank, is_not_doc)
+
+
 def tavily_search(query: str, api_key: str, trusted_domains: list[str]) -> list[str]:
     body: dict[str, object] = {"query": query, "max_results": 12, "search_depth": "basic"}
     if trusted_domains:
@@ -75,8 +89,41 @@ def tavily_search(query: str, api_key: str, trusted_domains: list[str]) -> list[
     with urllib.request.urlopen(req, timeout=60) as r:
         results = json.load(r).get("results", [])
     urls = [x["url"] for x in results if x.get("url")]
-    urls.sort(key=lambda u: not urllib.parse.urlsplit(u).path.lower().endswith((".pdf", ".docx", ".doc")))
+    urls.sort(key=_url_priority)
     return urls
+
+
+def _localize_html_images(txt: str, page_url: str, images_dir: Path | None, prefix: str) -> str:
+    """Tải ảnh trong bài viết HTML về data/images/ và thay URL bằng tên file cục bộ."""
+    if not images_dir:
+        return txt
+    images_dir.mkdir(parents=True, exist_ok=True)
+    url_map: dict[str, str] = {}
+
+    def repl(m: re.Match[str]) -> str:
+        raw_src = m.group(1).strip()
+        abs_url = urllib.parse.urljoin(page_url, raw_src)
+        if any(skip in abs_url.lower() for skip in ("logo", "avatar", "icon", "banner", "ads", ".svg")):
+            return ""
+        if abs_url in url_map:
+            return f" [hình: {url_map[abs_url]}] "
+        try:
+            if not allowed_by_robots(abs_url):
+                return " [hình] "
+            img_bytes, _, final_img = fetch_url(abs_url)
+            if len(img_bytes) < 1024 or len(img_bytes) > 5 * 1024 * 1024:
+                return ""
+            ext = Path(urllib.parse.urlsplit(final_img).path).suffix.lower()
+            if ext not in {".png", ".jpg", ".jpeg", ".gif", ".webp"}:
+                ext = ".png"
+            fname = f"{prefix}_{len(url_map)+1:02d}{ext}"
+            (images_dir / fname).write_bytes(img_bytes)
+            url_map[abs_url] = fname
+            return f" [hình: {fname}] "
+        except Exception:
+            return " [hình] "
+
+    return re.sub(r"\s*\[hình:\s*([^\]]+)\]\s*", repl, txt)
 
 
 def collect_candidates(
@@ -88,6 +135,7 @@ def collect_candidates(
     seen_urls: set[str],
     max_candidates: int = 5,
     local_only: bool = False,
+    images_dir: Path | None = None,
 ) -> list[tuple[Path, str]]:
     """Trả về danh sách (đường dẫn file trong inbox, source_url)."""
     inbox_dir.mkdir(parents=True, exist_ok=True)
@@ -137,7 +185,8 @@ def collect_candidates(
             except Exception as e:
                 print(f"  [{subject_id}] Lỗi đọc nguồn {src_url}: {e}")
 
-    # 4. Tải tối đa max_candidates URL mới về inbox
+    # 4. Sắp xếp lại theo độ ưu tiên tên miền + file PDF/Word rồi tải tối đa max_candidates
+    candidate_urls.sort(key=_url_priority)
     for u in candidate_urls:
         if len(candidates) >= max_candidates:
             break
@@ -175,7 +224,9 @@ def collect_candidates(
                 else:
                     txt = page_exam(html)
                     if txt:
-                        dest = inbox_dir / (hashlib.sha1(final.encode()).hexdigest()[:10] + ".txt")
+                        prefix = hashlib.sha1(final.encode()).hexdigest()[:10]
+                        txt = _localize_html_images(txt, final, images_dir, f"web_{subject_id}_{prefix[:6]}")
+                        dest = inbox_dir / (prefix + ".txt")
                         dest.write_text(txt, encoding="utf-8")
                         candidates.append((dest, final))
             time.sleep(1)
